@@ -3,14 +3,14 @@ Neste projetos as tarefas estão divididas para os dois integrantes da seguinte 
 
 Rafael: 
 
-Desenvolvimento da história;
+* Desenvolvimento da história;
 
-Criação de imagens;
+* Criação de imagens;
 
 
 
 Fernando:
 
-Programação do jogo;
+* Programação do jogo;
 
-Criação de audio;
+* Criação de audio;
