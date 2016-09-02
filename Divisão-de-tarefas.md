@@ -7,6 +7,8 @@ Desenvolvimento da história;
 
 Criação de imagens;
 
+
+
 Fernando:
 
 Programação do jogo;
